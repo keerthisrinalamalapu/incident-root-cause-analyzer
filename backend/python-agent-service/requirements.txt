@@ -1,0 +1,28 @@
+# Core Framework
+fastapi==0.109.0
+uvicorn[standard]==0.27.0
+python-dotenv==1.0.0
+pydantic==2.5.3
+pydantic-settings==2.1.0
+
+# LangChain and LangGraph
+langchain==0.1.0
+langchain-openai==0.0.2
+langchain-community==0.0.10
+langchain-core==0.1.10
+langgraph==0.0.20
+
+# Vector Store
+chromadb==0.4.22
+
+# Logging
+loguru==0.7.2
+
+# HTTP Client
+httpx==0.26.0
+
+# OpenAI
+openai==1.7.2
+
+# Additional utilities
+python-multipart==0.0.6
